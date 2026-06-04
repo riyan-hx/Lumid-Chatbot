@@ -7,7 +7,7 @@ import "./globals.css"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Lumid - Emotional AI Assistant",
+  title: "HopEmo - Emotional AI Assistant",
   description: "Your personal emotional AI companion for mental wellbeing and support",
   generator: 'v0.dev'
 }
