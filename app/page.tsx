@@ -347,7 +347,7 @@ export default function LumidApp() {
   const currentMessages = currentSession?.messages || []
 
   return (
-    <div className="flex h-screen bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50 overflow-hidden">
+    <div className="lumid-background flex h-screen overflow-hidden">
       {/* Sidebar Overlay for Mobile */}
       {isMobile && isSidebarOpen && (
         <div className="fixed inset-0 bg-black/50 z-40 lg:hidden" onClick={() => setIsSidebarOpen(false)} />
