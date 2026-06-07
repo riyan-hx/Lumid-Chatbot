@@ -367,7 +367,7 @@ export default function LumidApp() {
                 <Heart className="w-4 h-4 text-white" />
               </div>
               <div>
-                <h1 className="text-lg font-bold text-gray-900">Lumid</h1>
+                <h1 className="text-lg font-bold text-gray-900">HopEmo</h1>
                 <p className="text-xs text-green-600">Emotional AI</p>
               </div>
             </div>
@@ -460,7 +460,7 @@ export default function LumidApp() {
                 <Heart className="w-4 h-4 text-white" />
               </div>
               <div className="hidden sm:block">
-                <h2 className="font-semibold text-gray-900">Lumid AI</h2>
+                <h2 className="font-semibold text-gray-900">HopEmo AI</h2>
                 <p className="text-xs text-green-600">Emotional Support Assistant</p>
               </div>
             </div>
@@ -597,7 +597,7 @@ export default function LumidApp() {
                         <div className="bg-white border border-green-100 rounded-2xl px-4 py-3 shadow-md">
                           <div className="flex items-center gap-2">
                             <Loader2 className="w-4 h-4 animate-spin text-green-600" />
-                            <span className="text-sm text-gray-600">Lumid is thinking...</span>
+                            <span className="text-sm text-gray-600">HopEmo is thinking...</span>
                           </div>
                         </div>
                       </div>
@@ -619,7 +619,7 @@ export default function LumidApp() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     onKeyPress={handleKeyPress}
-                    placeholder="Message Lumid..."
+                    placeholder="Message HopEmo..."
                     className="w-full rounded-2xl border-green-200 px-4 py-3 text-sm focus:border-green-400 focus:ring-green-400 bg-white shadow-sm resize-none min-h-[48px]"
                     disabled={isLoading}
                   />
