@@ -178,6 +178,16 @@ input,
   background-image: linear-gradient(to right, var(--tw-gradient-stops));
 }
 
+/* Soft mint background inspired by the provided reference */
+.lumid-background {
+  background-color: #edf5ef;
+  background-image:
+    radial-gradient(circle at 6% 14%, rgba(148, 210, 174, 0.58) 0, rgba(148, 210, 174, 0.22) 18%, rgba(148, 210, 174, 0) 38%),
+    radial-gradient(circle at 82% 76%, rgba(154, 214, 182, 0.52) 0, rgba(154, 214, 182, 0.2) 20%, rgba(154, 214, 182, 0) 42%),
+    radial-gradient(circle at 64% 58%, rgba(210, 232, 215, 0.75) 0, rgba(210, 232, 215, 0.28) 18%, rgba(210, 232, 215, 0) 34%),
+    linear-gradient(135deg, #f4faf5 0%, #ebf5ef 42%, #e4f0e8 68%, #edf6f0 100%);
+}
+
 /* Truncate text */
 .truncate {
   overflow: hidden;
